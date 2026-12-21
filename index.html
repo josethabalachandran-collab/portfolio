@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio.</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>dharani josetha</span></h1>
+
+            <h2>I'm a <span id="typing"></span></h2>
+
+           <img src="images.jpg" alt="image" style="height: 120px; width: 120px;">
+
+
+            <p>
+                I am passionate about web development
+                and creating beautiful, responsive websites.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-circle">
+                <img src="https://placehold.co/350x350/1e293b/ffffff?text=your photo"
+                     alt="My Profile">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <h3>Who Am I?</h3>
+
+            <p>
+                Hello! My name is Your Name.
+                I am interested in web development,
+                programming and technology.
+
+                I enjoy learning HTML, CSS, JavaScript
+                and Java. My goal is to become a
+                professional developer.
+            </p>
+
+            <a href="#contact" class="btn">Let's Connect</a>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Web Structure</p>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Web Designing</p>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 80%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Web Development</p>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 70%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Programming</p>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 75%"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">🌐</div>
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio using HTML, CSS and JavaScript.</p>
+                <a href="#contact">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+                <h3>Calculator</h3>
+                <p>A simple calculator application using JavaScript.</p>
+                <a href="#contact">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🎓</div>
+                <h3>Student Management</h3>
+                <p>A student information management project using Java.</p>
+                <a href="#contact">View Project</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="education-card">
+            <h3>Your Degree / Course</h3>
+            <p>Your College Name</p>
+            <p>Year: 2024 - 2027</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <form id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <input type="text" id="subject"
+                   placeholder="Subject" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+            <p id="formStatus" aria-live="polite"></p>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Your Name | All Rights Reserved</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
